@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+     CPF_253     0.6285    0.6206    0.6245       804
+      SL_284     0.7988    0.8041    0.8015      1506
+
+    accuracy                         0.7403      2310
+   macro avg     0.7136    0.7124    0.7130      2310
+weighted avg     0.7395    0.7403    0.7399      2310

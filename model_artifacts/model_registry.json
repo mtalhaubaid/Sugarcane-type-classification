@@ -1,0 +1,75 @@
+{
+  "feature_names": [
+    "blue",
+    "green",
+    "red",
+    "nir",
+    "red_edge_1",
+    "red_edge_2",
+    "red_edge_3",
+    "nir_narrow",
+    "swir_1",
+    "swir_2",
+    "NDVI",
+    "EVI",
+    "NDRE",
+    "GNDVI"
+  ],
+  "models": {
+    "Random Forest": {
+      "file": "model_artifacts\\random_forest.joblib",
+      "metrics": {
+        "accuracy": 0.9593073593073593,
+        "precision": 0.9593073593073593,
+        "recall": 0.9593073593073593,
+        "f1": 0.9593073593073593,
+        "roc_auc": 0.9933698043646311
+      },
+      "train_time_seconds": 1.1226322000002256
+    },
+    "SVM (RBF)": {
+      "file": "model_artifacts\\svm_rbf.joblib",
+      "metrics": {
+        "accuracy": 0.8385281385281386,
+        "precision": 0.8523193238758469,
+        "recall": 0.8385281385281386,
+        "f1": 0.8413167945184619,
+        "roc_auc": 0.9009633109353631
+      },
+      "train_time_seconds": 9.884376900008647
+    },
+    "SVM (Linear)": {
+      "file": "model_artifacts\\svm_linear.joblib",
+      "metrics": {
+        "accuracy": 0.7402597402597403,
+        "precision": 0.739522297883822,
+        "recall": 0.7402597402597403,
+        "f1": 0.7398767850084809,
+        "roc_auc": 0.8113586285042252
+      },
+      "train_time_seconds": 812.2909004999965
+    },
+    "Logistic Regression": {
+      "file": "model_artifacts\\logistic_regression.joblib",
+      "metrics": {
+        "accuracy": 0.7264069264069264,
+        "precision": 0.759017721610486,
+        "recall": 0.7264069264069264,
+        "f1": 0.7326334604560759,
+        "roc_auc": 0.806494585505408
+      },
+      "train_time_seconds": 0.6643530000001192
+    },
+    "Gradient Boosting": {
+      "file": "model_artifacts\\gradient_boosting.joblib",
+      "metrics": {
+        "accuracy": 0.9233766233766234,
+        "precision": 0.9237219174227539,
+        "recall": 0.9233766233766234,
+        "f1": 0.9235178005167755,
+        "roc_auc": 0.9730220907415116
+      },
+      "train_time_seconds": 3.504692200003774
+    }
+  }
+}
