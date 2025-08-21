@@ -1,0 +1,101 @@
+{
+  "download_type": "multi_temporal",
+  "target_period": "July-August 2024",
+  "purpose": "sugarcane_classification",
+  "total_images": 3,
+  "dates": [
+    "20240703",
+    "20240713",
+    "20240718"
+  ],
+  "bbox": [
+    73.43878607347601,
+    31.37912183775242,
+    73.48252943634999,
+    31.411321291994998
+  ],
+  "bands_count": 10,
+  "bands_info": {
+    "blue": "B02 - Blue (490nm)",
+    "green": "B03 - Green (560nm)",
+    "red": "B04 - Red (665nm)",
+    "nir": "B08 - NIR (842nm) - Key for vegetation",
+    "red_edge_1": "B05 - Red Edge (705nm) - Crop discrimination",
+    "red_edge_2": "B06 - Red Edge (740nm) - Stress detection",
+    "red_edge_3": "B07 - Red Edge (783nm) - Chlorophyll",
+    "nir_narrow": "B8A - NIR Narrow (865nm) - Vegetation structure",
+    "swir_1": "B11 - SWIR (1610nm) - Water content",
+    "swir_2": "B12 - SWIR (2190nm) - Crop maturity"
+  },
+  "individual_images": {
+    "20240703": {
+      "date": "20240703",
+      "cloud_cover": 20.693713,
+      "bbox": [
+        73.43878607347601,
+        31.37912183775242,
+        73.48252943634999,
+        31.411321291994998
+      ],
+      "files": {
+        "blue": "sentinel2_multitemporal\\date_20240703\\blue_B02.tif",
+        "green": "sentinel2_multitemporal\\date_20240703\\green_B03.tif",
+        "red": "sentinel2_multitemporal\\date_20240703\\red_B04.tif",
+        "nir": "sentinel2_multitemporal\\date_20240703\\nir_B08.tif",
+        "red_edge_1": "sentinel2_multitemporal\\date_20240703\\red_edge_1_B05.tif",
+        "red_edge_2": "sentinel2_multitemporal\\date_20240703\\red_edge_2_B06.tif",
+        "red_edge_3": "sentinel2_multitemporal\\date_20240703\\red_edge_3_B07.tif",
+        "nir_narrow": "sentinel2_multitemporal\\date_20240703\\nir_narrow_B8A.tif",
+        "swir_1": "sentinel2_multitemporal\\date_20240703\\swir_1_B11.tif",
+        "swir_2": "sentinel2_multitemporal\\date_20240703\\swir_2_B12.tif"
+      },
+      "image_index": 0
+    },
+    "20240713": {
+      "date": "20240713",
+      "cloud_cover": 20.213565,
+      "bbox": [
+        73.43878607347601,
+        31.37912183775242,
+        73.48252943634999,
+        31.411321291994998
+      ],
+      "files": {
+        "blue": "sentinel2_multitemporal\\date_20240713\\blue_B02.tif",
+        "green": "sentinel2_multitemporal\\date_20240713\\green_B03.tif",
+        "red": "sentinel2_multitemporal\\date_20240713\\red_B04.tif",
+        "nir": "sentinel2_multitemporal\\date_20240713\\nir_B08.tif",
+        "red_edge_1": "sentinel2_multitemporal\\date_20240713\\red_edge_1_B05.tif",
+        "red_edge_2": "sentinel2_multitemporal\\date_20240713\\red_edge_2_B06.tif",
+        "red_edge_3": "sentinel2_multitemporal\\date_20240713\\red_edge_3_B07.tif",
+        "nir_narrow": "sentinel2_multitemporal\\date_20240713\\nir_narrow_B8A.tif",
+        "swir_1": "sentinel2_multitemporal\\date_20240713\\swir_1_B11.tif",
+        "swir_2": "sentinel2_multitemporal\\date_20240713\\swir_2_B12.tif"
+      },
+      "image_index": 1
+    },
+    "20240718": {
+      "date": "20240718",
+      "cloud_cover": 9.491176,
+      "bbox": [
+        73.43878607347601,
+        31.37912183775242,
+        73.48252943634999,
+        31.411321291994998
+      ],
+      "files": {
+        "blue": "sentinel2_multitemporal\\date_20240718\\blue_B02.tif",
+        "green": "sentinel2_multitemporal\\date_20240718\\green_B03.tif",
+        "red": "sentinel2_multitemporal\\date_20240718\\red_B04.tif",
+        "nir": "sentinel2_multitemporal\\date_20240718\\nir_B08.tif",
+        "red_edge_1": "sentinel2_multitemporal\\date_20240718\\red_edge_1_B05.tif",
+        "red_edge_2": "sentinel2_multitemporal\\date_20240718\\red_edge_2_B06.tif",
+        "red_edge_3": "sentinel2_multitemporal\\date_20240718\\red_edge_3_B07.tif",
+        "nir_narrow": "sentinel2_multitemporal\\date_20240718\\nir_narrow_B8A.tif",
+        "swir_1": "sentinel2_multitemporal\\date_20240718\\swir_1_B11.tif",
+        "swir_2": "sentinel2_multitemporal\\date_20240718\\swir_2_B12.tif"
+      },
+      "image_index": 2
+    }
+  }
+}

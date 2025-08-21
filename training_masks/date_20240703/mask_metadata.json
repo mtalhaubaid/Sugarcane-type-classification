@@ -1,0 +1,28 @@
+{
+  "date": "date_20240703",
+  "image_size": {
+    "width": 421,
+    "height": 363
+  },
+  "coordinate_system": "EPSG:32643",
+  "bounds": [
+    351541.49499154673,
+    3472612.0698996447,
+    355751.49499154673,
+    3476242.0698996447
+  ],
+  "masks_created": {
+    "CPF_253": {
+      "file": "training_masks\\date_20240703\\mask_CPF_253.tif",
+      "pixel_count": 1339,
+      "class_id": 0
+    },
+    "SL_284": {
+      "file": "training_masks\\date_20240703\\mask_SL_284.tif",
+      "pixel_count": 2510,
+      "class_id": 1
+    }
+  },
+  "combined_mask": "training_masks\\date_20240703\\mask_combined.tif",
+  "total_training_pixels": 3849
+}

@@ -1,0 +1,23 @@
+{
+  "date": "20240713",
+  "cloud_cover": 20.213565,
+  "bbox": [
+    73.43878607347601,
+    31.37912183775242,
+    73.48252943634999,
+    31.411321291994998
+  ],
+  "files": {
+    "blue": "sentinel2_multitemporal\\date_20240713\\blue_B02.tif",
+    "green": "sentinel2_multitemporal\\date_20240713\\green_B03.tif",
+    "red": "sentinel2_multitemporal\\date_20240713\\red_B04.tif",
+    "nir": "sentinel2_multitemporal\\date_20240713\\nir_B08.tif",
+    "red_edge_1": "sentinel2_multitemporal\\date_20240713\\red_edge_1_B05.tif",
+    "red_edge_2": "sentinel2_multitemporal\\date_20240713\\red_edge_2_B06.tif",
+    "red_edge_3": "sentinel2_multitemporal\\date_20240713\\red_edge_3_B07.tif",
+    "nir_narrow": "sentinel2_multitemporal\\date_20240713\\nir_narrow_B8A.tif",
+    "swir_1": "sentinel2_multitemporal\\date_20240713\\swir_1_B11.tif",
+    "swir_2": "sentinel2_multitemporal\\date_20240713\\swir_2_B12.tif"
+  },
+  "image_index": 1
+}
