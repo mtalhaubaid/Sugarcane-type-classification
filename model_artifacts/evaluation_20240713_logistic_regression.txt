@@ -1,0 +1,14 @@
+Accuracy: 0.7799
+F1 (weighted): 0.7851
+Confusion matrix:
+[[1231  108]
+ [ 739 1771]]
+
+              precision    recall  f1-score   support
+
+     CPF_253     0.6249    0.9193    0.7440      1339
+      SL_284     0.9425    0.7056    0.8070      2510
+
+    accuracy                         0.7799      3849
+   macro avg     0.7837    0.8125    0.7755      3849
+weighted avg     0.8320    0.7799    0.7851      3849

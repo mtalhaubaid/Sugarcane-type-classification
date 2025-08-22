@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+
 """
 Step 1: Convert KML training data to GeoJSON for Sugarcane Classification
 Run this first to prepare your training data

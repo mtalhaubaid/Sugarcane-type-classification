@@ -25,7 +25,7 @@
         "f1": 0.9593073593073593,
         "roc_auc": 0.9933698043646311
       },
-      "train_time_seconds": 1.1226322000002256
+      "train_time_seconds": 0.8714168000001337
     },
     "SVM (RBF)": {
       "file": "model_artifacts\\svm_rbf.joblib",
@@ -36,7 +36,7 @@
         "f1": 0.8413167945184619,
         "roc_auc": 0.9009633109353631
       },
-      "train_time_seconds": 9.884376900008647
+      "train_time_seconds": 6.902912500000184
     },
     "SVM (Linear)": {
       "file": "model_artifacts\\svm_linear.joblib",
@@ -47,18 +47,18 @@
         "f1": 0.7398767850084809,
         "roc_auc": 0.8113586285042252
       },
-      "train_time_seconds": 812.2909004999965
+      "train_time_seconds": 760.0071524999998
     },
     "Logistic Regression": {
       "file": "model_artifacts\\logistic_regression.joblib",
       "metrics": {
-        "accuracy": 0.7264069264069264,
-        "precision": 0.759017721610486,
-        "recall": 0.7264069264069264,
-        "f1": 0.7326334604560759,
-        "roc_auc": 0.806494585505408
+        "accuracy": 0.7714285714285715,
+        "precision": 0.8093058489054213,
+        "recall": 0.7714285714285715,
+        "f1": 0.7767824274649391,
+        "roc_auc": 0.8173186193864674
       },
-      "train_time_seconds": 0.6643530000001192
+      "train_time_seconds": 0.5096020000000863
     },
     "Gradient Boosting": {
       "file": "model_artifacts\\gradient_boosting.joblib",
@@ -69,7 +69,7 @@
         "f1": 0.9235178005167755,
         "roc_auc": 0.9730220907415116
       },
-      "train_time_seconds": 3.504692200003774
+      "train_time_seconds": 3.650891799999954
     }
   }
 }

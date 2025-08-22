@@ -133,7 +133,31 @@ def make_rgb_from_bands(bands: Dict[str, np.ndarray]) -> np.ndarray:
     return (out * 255).astype(np.uint8)
 
 
+# def save_overlay_png(path: str, rgb: np.ndarray, classes: np.ndarray, alpha: float = 0.45) -> None:
+#     os.makedirs(os.path.dirname(path), exist_ok=True)
+#     overlay = rgb.astype(np.float32).copy()
+
+#     # Colors: 0=CPF_253 (red), 1=SL_284 (green)
+#     color_map = {
+#         0: np.array([255, 0, 0], dtype=np.float32),
+#         1: np.array([0, 200, 0], dtype=np.float32),
+#     }
+
+#     mask = classes >= 0  # valid pixels
+#     for cls_id, color in color_map.items():
+#         m = mask & (classes == cls_id)
+#         if np.any(m):
+#             overlay[m] = (1 - alpha) * overlay[m] + alpha * color
+
+#     from PIL import Image
+#     Image.fromarray(np.clip(overlay, 0, 255).astype(np.uint8)).save(path)
+
+
+
 def save_overlay_png(path: str, rgb: np.ndarray, classes: np.ndarray, alpha: float = 0.45) -> None:
+    import PIL
+    from PIL import Image, ImageDraw, ImageFont
+
     os.makedirs(os.path.dirname(path), exist_ok=True)
     overlay = rgb.astype(np.float32).copy()
 
@@ -149,8 +173,41 @@ def save_overlay_png(path: str, rgb: np.ndarray, classes: np.ndarray, alpha: flo
         if np.any(m):
             overlay[m] = (1 - alpha) * overlay[m] + alpha * color
 
-    from PIL import Image
-    Image.fromarray(np.clip(overlay, 0, 255).astype(np.uint8)).save(path)
+    # Convert to PIL Image
+    img = Image.fromarray(np.clip(overlay, 0, 255).astype(np.uint8))
+
+    # Draw legend box
+    draw = ImageDraw.Draw(img)
+
+    # Try to load a default font
+    try:
+        font = ImageFont.truetype("arial.ttf", 18)
+    except:
+        font = ImageFont.load_default()
+
+    # Legend position (bottom-left corner)
+    legend_x, legend_y = 20, img.height - 80
+    box_width, box_height = 180, 60
+
+    # Background rectangle for legend
+    draw.rectangle(
+        [legend_x, legend_y, legend_x + box_width, legend_y + box_height],
+        fill=(255, 255, 255, 200), outline=(0, 0, 0)
+    )
+
+    # Draw color boxes + text
+    legend_items = [(0, "CPF-253"), (1, "SL-284")]
+    for i, (cls_id, label) in enumerate(legend_items):
+        color = tuple(color_map[cls_id].astype(int))
+        y_offset = legend_y + 10 + i * 25
+        # Color square
+        draw.rectangle([legend_x + 10, y_offset, legend_x + 30, y_offset + 20], fill=color, outline=(0, 0, 0))
+        # Text
+        draw.text((legend_x + 40, y_offset), f"{cls_id} = {label}", fill=(0, 0, 0), font=font)
+
+    # Save
+    img.save(path)
+
 
 
 def evaluate_against_mask(classes: np.ndarray, mask_path: str) -> Tuple[str, Dict[str, float]]:
